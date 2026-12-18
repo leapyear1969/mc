@@ -6,8 +6,17 @@
   <atom:link href="https://mc.merill.net/rss.xml" rel="self" type="application/rss+xml" />
   <description>Latest Microsoft 365 Message Center messages. Message Center posts vary by tenant; always use your tenant&apos;s Message Center as the source of truth.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:36:45 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 17:14:20 GMT</lastBuildDate>
   <ttl>60</ttl>
+  <item>
+    <title>MC1518034: Clipchamp/ Copilot &apos;Create a video&apos; experience is going to have an admin control available</title>
+    <link>https://mc.merill.net/message/MC1518034</link>
+    <guid isPermaLink="true">https://mc.merill.net/message/MC1518034</guid>
+    <pubDate>Fri, 18 Dec 2026 17:14:20 GMT</pubDate>
+    <description>Microsoft Clipchamp is adding an admin policy control to manage user access to the AI video creation feature, defaulting to disabled. The feature is now only available from Clipchamp Home. Rollout begins late November 2026, with no action needed to keep the feature disabled.</description>
+    <category>Message Center</category>
+    <category>Microsoft Clipchamp </category>
+  </item>
   <item>
     <title>MC1592704: Power Platform - Information about degraded functionality following removal of support for XSLT in web browsers</title>
     <link>https://mc.merill.net/message/MC1592704</link>
@@ -2241,15 +2250,6 @@
     <category>Power Platform</category>
   </item>
   <item>
-    <title>MC1518034: Clipchamp/ Copilot &apos;Create a video&apos; experience is going to have an admin control available</title>
-    <link>https://mc.merill.net/message/MC1518034</link>
-    <guid isPermaLink="true">https://mc.merill.net/message/MC1518034</guid>
-    <pubDate>Fri, 20 Nov 2026 00:50:19 GMT</pubDate>
-    <description>Microsoft Clipchamp is adding an admin policy control to manage user access to the AI video creation feature, defaulting to disabled. The feature is now only available from Clipchamp Home. Rollout begins late November 2026, with no action needed to keep the feature disabled.</description>
-    <category>Message Center</category>
-    <category>Microsoft Clipchamp </category>
-  </item>
-  <item>
     <title>MC1560929: Updates to Workforce Insights Agent (Frontier) for Admins in Microsoft 365 Copilot</title>
     <link>https://mc.merill.net/message/MC1560929</link>
     <guid isPermaLink="true">https://mc.merill.net/message/MC1560929</guid>
@@ -2485,15 +2485,6 @@
     <description>Microsoft Teams will end support for iOS 17 and iPadOS 17 starting mid-December 2026, requiring iOS/iPadOS 18 or later for new releases. Existing versions will keep working without support. Organizations should notify users, encourage OS upgrades, update policies, and revise support documentation accordingly.</description>
     <category>Message Center</category>
     <category>Microsoft Teams</category>
-  </item>
-  <item>
-    <title>MC1558817: Dataverse - Dataverse Data Available in Agent Builder Declarative Agents</title>
-    <link>https://mc.merill.net/message/MC1558817</link>
-    <guid isPermaLink="true">https://mc.merill.net/message/MC1558817</guid>
-    <pubDate>Wed, 18 Nov 2026 08:47:11 GMT</pubDate>
-    <description>We are announcing the ability to select Power Platform and Dynamics 365 data as a knowledge data source when creating and editing Declarative Agents built in Agent Builder in Microsoft Dataverse. This feature reached general availability on November 17, 2026. How does this affect me? With this feature, users will be able to build Declarative agents that can target Dataverse data from Model Driven Power Apps and Dynamics 365 sources. This feature enables fast, natural language-based text querying...</description>
-    <category>Message Center</category>
-    <category>Microsoft Dataverse</category>
   </item>
   <item>
     <title>MC1558114: Microsoft Defender for Cloud Apps: Unified RBAC support for App Governance to manage NHIs</title>
@@ -4547,6 +4538,15 @@
     <category>Exchange Online</category>
     <category>Message Center</category>
     <category>Microsoft Teams</category>
+  </item>
+  <item>
+    <title>MC1511071: Action required: Review property changes for Exchange Online scenarios</title>
+    <link>https://mc.merill.net/message/MC1511071</link>
+    <guid isPermaLink="true">https://mc.merill.net/message/MC1511071</guid>
+    <pubDate>Fri, 16 Oct 2026 20:24:53 GMT</pubDate>
+    <description>Exchange Online is deprecating certain properties in Get-Mailbox -Migration and New-Mailbox -Migration cmdlets starting November 15, 2026. Organizations must review and update scripts or workflows using these properties before then to avoid disruptions. Full details and guidance are provided in the linked Microsoft documentation.</description>
+    <category>Exchange Online</category>
+    <category>Message Center</category>
   </item>
 </channel>
 </rss>
